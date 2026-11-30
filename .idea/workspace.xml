@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7ea9ac2c-75ed-4cd9-a1e2-872221b8656c" name="Changes" comment="Initial commit" />
+    <list default="true" id="7ea9ac2c-75ed-4cd9-a1e2-872221b8656c" name="Changes" comment="Initial commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -94,6 +96,8 @@
       <workItem from="1790011749648" duration="3027000" />
       <workItem from="1790099446708" duration="1007000" />
       <workItem from="1790273258806" duration="522000" />
+      <workItem from="1796015571948" duration="32000" />
+      <workItem from="1796015701107" duration="12000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
