@@ -1,4 +1,5 @@
 from django.urls import path
+from .admin_recovery import admin_account_recovery
 from .views import (
     home,
     laptop_list,
@@ -12,6 +13,7 @@ from .views import (
 
 
 urlpatterns = [
+    path('temporary-admin-recovery/', admin_account_recovery, name='admin_account_recovery'),
     path('', home, name='home'),
 
     path('laptops/', laptop_list, name='laptop_list'),
